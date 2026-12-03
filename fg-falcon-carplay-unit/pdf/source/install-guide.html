@@ -10,7 +10,7 @@
 <body>
 <!--
   Built from (kalteclabs/fg-falcon-carplay-unit, main):
-  install-guide.md v1.7 · parts-list.md v1.6 · free-bracket.md v1.7 · README.md v1.7 (Kits and parts, Why it's free)
+  install-guide.md v1.8 · parts-list.md v1.7 · free-bracket.md v1.8 · README.md v1.9 (Kits and parts, Why it's free)
   When a guide changes, change the matching page below, bump PDF_VERSION/PDF_DATE in the cover and back page, and run build.sh.
 -->
 
@@ -21,11 +21,11 @@
     <h1>FG FALCON CARPLAY UNIT</h1>
     <h1 class="pine" style="color:var(--pine)">INSTALL GUIDE</h1>
   </div>
-  <p class="sub">Install guide to build and install your own FG Falcon CarPlay unit for about A$70 in parts, all provided free by KALTEC.</p>
+  <p class="sub">Install guide to build and install your own FG Falcon CarPlay unit for about $70 AUD in parts, all provided free by KALTEC.</p>
   <p class="fit">For FG-X and FG MkI and MkII Falcons. Not suitable for FPV.</p>
   <div class="hero slant" style="background-image:url('../../images/fg-installed.jpg'); background-position: center 58%;"></div>
   <div class="bar">
-    <div><b>Install guide v2.1 · 29 Nov 2026</b><br>Install guide v1.7 · parts list v1.6 · free bracket v1.7</div>
+    <div><b>Install guide v2.2 · 3 Dec 2026</b><br>Install guide v1.8 · parts list v1.7 · free bracket v1.8</div>
     <div style="text-align:right">github.com/kalteclabs/fg-falcon-carplay-unit<br>KALTEC · CC BY-SA 4.0</div>
   </div>
 </section>
@@ -33,10 +33,10 @@
 <!-- ============ 2 · KITS ============ -->
 <section class="page">
   <h1 id="kits">READY-MADE KITS</h1>
-  <p class="lead">Ready-made KALTEC kits and parts, for anyone without a 3D printer or who'd rather not make the power lead. Kits, brackets and harnesses are at <a href="https://kaltec.au"><b>kaltec.au</b></a>.</p>
+  <p class="lead">Ready-made KALTEC kits and parts, for anyone without a 3D printer or who'd rather not make the power lead. Kits and brackets are at <a href="https://kaltec.au"><b>kaltec.au</b></a>.</p>
   <div class="row" style="width:132mm; margin-left:auto; margin-right:auto">
-    <figure style="flex:1.60"><img src="../../images/fg-installed-side.jpg" alt=""><figcaption>A KALTEC kit fitted in an FG Falcon</figcaption></figure>
-    <figure style="flex:0.75"><img src="../../images/in-dash-powered-on.jpg" alt=""><figcaption>Powered on with the key</figcaption></figure>
+    <figure style="flex:1.33"><img src="../../images/kit-installed-cig.jpg" alt=""><figcaption>Cigarette power kit fitted</figcaption></figure>
+    <figure style="flex:1.33"><img src="../../images/kit-installed-fuse-tap-angle.jpg" alt=""><figcaption>Fuse tap power kit fitted: no cables on show</figcaption></figure>
   </div>
   <div class="row" style="width:150mm; margin-left:auto; margin-right:auto">
     <figure style="flex:1.42"><img src="../../images/kit-cig-angle.jpg" alt=""><figcaption>Cigarette power kit: head unit fitted in the bracket, power lead and AUX lead</figcaption></figure>
@@ -44,13 +44,13 @@
   </div>
   <div class="row">
     <figure style="flex:1.10"><img src="../../images/kit-fuse-tap-overhead.jpg" alt=""><figcaption>Fuse tap power kit from above</figcaption></figure>
-    <figure style="flex:1.60"><img src="../../images/cig-harness.jpg" alt=""><figcaption>Cigarette to Power Harness</figcaption></figure>
+    <figure style="flex:1.65"><img src="../../images/bracket.jpg" alt=""><figcaption>The KALTEC bracket on its own</figcaption></figure>
     <figure style="flex:1.23"><img src="../../images/unit-rear-leads-angle.jpg" alt=""><figcaption>Leads plugged into the head unit</figcaption></figure>
   </div>
   <div class="cols" style="gap:4mm">
     <div class="qrbox" style="margin:0; background:var(--jade-100); border-color:var(--pine)">
       <img src="qr/qr-kaltec.svg" alt="QR code to kaltec.au" style="width:26mm;height:26mm">
-      <div><h3>KITS, BRACKETS AND HARNESSES</h3><p><a href="https://kaltec.au"><b>kaltec.au</b></a></p></div>
+      <div><h3>KITS AND BRACKETS</h3><p><a href="https://kaltec.au"><b>kaltec.au</b></a></p></div>
     </div>
     <div class="qrbox" style="margin:0">
       <img src="qr/qr-kit-guide.svg" alt="QR code to kaltec.au/guide" style="width:26mm;height:26mm">
@@ -82,7 +82,7 @@
   <div class="routes">
     <div class="route">
       <h3>CIGARETTE POWER</h3>
-      <div class="meta">About 10 minutes · about A$65 in parts</div>
+      <div class="meta">About 10 minutes · about $65 AUD in parts</div>
       <p>The easiest way. Plug the unit into the cigarette lighter and have a full plug-and-play setup within minutes. <em>It's fully reversible: keep the tissue box, and it goes straight back in.</em></p>
       <div class="row" style="margin:2mm 0 0">
         <figure><img src="../../images/kit-parts-cig.jpg" alt="Head unit, bracket, cigarette plug lead and RCA cable"></figure>
@@ -92,7 +92,7 @@
     </div>
     <div class="route">
       <h3>FUSE TAP POWER</h3>
-      <div class="meta">About 30–45 minutes · about A$75 in parts</div>
+      <div class="meta">About 30–45 minutes · about $75 AUD in parts</div>
       <p>Attach two fuse taps in your fuse box and hide the cable for a more integrated setup. Keeps the clock and settings, and frees up the cigarette lighter. <em>A little more time-consuming, as you need to take an interior panel off to hide the cable.</em></p>
       <div class="row" style="margin:2mm 0 0">
         <figure style="flex:0 0 38.5mm"><img src="../../images/kit-fuse-tap.jpg" alt="Head unit in the bracket with the fuse tap power lead and RCA-to-AUX lead"></figure>
@@ -147,7 +147,7 @@
   <h1 id="parts">PARTS LIST</h1>
   <div class="side" style="--w:62mm; margin-bottom:3mm">
     <div class="txt">
-      <p>Building this yourself costs about <b>A$70</b> in parts, head unit included (A$65–75 depending on how you power it). Most of that is the head unit itself (about $50). Prices are in AUD. The links are the exact parts we used. Copy the <b>search term</b> into AliExpress for the current cheapest options.</p>
+      <p>Building this yourself costs about <b>$70 AUD</b> in parts, head unit included ($65–75 AUD depending on how you power it). Most of that is the head unit itself (about $50). Prices are in AUD. The links are the exact parts we used. Copy the <b>search term</b> into AliExpress for the current cheapest options.</p>
       <p>Any head unit works, as long as it's <b>single DIN</b>: the standard 18 × 5 cm size, not double DIN.</p>
     </div>
     <figure><img src="../../images/head-unit.jpg" alt="Single-DIN CarPlay head unit"><figcaption>Single-DIN CarPlay head unit</figcaption></figure>
@@ -171,7 +171,7 @@
     <colgroup><col style="width:23mm"><col style="width:20mm"><col><col style="width:22mm"><col style="width:36mm"></colgroup>
     <tr><th>Part</th><th>Price</th><th>About</th><th>Links to buy</th><th>Search term</th></tr>
     <tr><td><b>Cigarette plug lead</b></td><td>$3 for 2</td><td>Plugs into the factory outlet under the slot. Get one with a <b class="m">10A</b> fuse and <b>0.75 mm² or thicker</b> wire.</td><td><a href="https://www.aliexpress.com/item/1005007145876029.html">AliExpress</a></td><td class="m">'Fused cigarette plug 10A' · 'Cigarette lighter male plug'</td></tr>
-    <tr class="total"><td colspan="5">Cigarette power total: about A$65</td></tr>
+    <tr class="total"><td colspan="5">Cigarette power total: about $65 AUD</td></tr>
   </table>
   <div class="row" style="width:150mm; margin-left:auto; margin-right:auto">
     <figure style="flex:2.26"><img src="../../images/cig-lead-3.jpg" alt=""><figcaption>A finished cigarette power lead</figcaption></figure>
@@ -191,7 +191,7 @@
     <tr><td><b>2 fuse taps, mini blade</b></td><td>$5 for 5</td><td>Holds the car's original fuse plus a second one for the head unit, so it gets power without cutting any wires.</td><td><a href="https://www.aliexpress.com/item/1005010560224519.html">AliExpress</a> · <a href="https://www.supercheapauto.com.au/p/sca-sca-add-a-circuit-twin-mini-fuse/726757.html">Supercheap</a></td><td class="m">'Mini blade fuse tap' · 'Add a circuit mini'</td></tr>
     <tr><td><b>Mini blade fuses: one <span class="m">10A</span> and one <span class="m">5A</span></b></td><td>$4 for 6</td><td><b class="m">10A</b> in the <span class="m">ALWAYS ON</span> tap, <b class="m">5A</b> in the <span class="m">KEY ON</span> tap. Don't rely on the fuses that come with the taps. This pack has both.</td><td><a href="https://www.supercheapauto.com.au/p/sca-sca-automotive-fuses-mini-blade-assorted-6-pack/726752.html">Supercheap</a></td><td class="m">'Mini blade fuse 10A' · 'Mini blade fuse 5A'</td></tr>
     <tr><td><b>Wire</b></td><td>$10 for 4 m</td><td>Extends the power wires to the fuse box. Use <b>0.75 mm² or thicker</b>. Supercheap's "4 mm" cable is sized by outside diameter; its core is about 1.85 mm².</td><td><a href="https://www.aliexpress.com/item/1005009017260144.html">AliExpress</a> · <a href="https://www.supercheapauto.com.au/p/sca-sca-automotive-cable-single-core-15a-4mm-x-4m-blue/376702.html">Supercheap</a></td><td class="m">'0.75 mm² automotive wire' · '18 AWG automotive wire'</td></tr>
-    <tr class="total"><td colspan="5">Fuse tap power total: about A$75</td></tr>
+    <tr class="total"><td colspan="5">Fuse tap power total: about $75 AUD</td></tr>
   </table>
   <figure class="fig-c" style="width:95mm"><img src="../../images/fuse-lead.jpg" alt=""><figcaption>A finished fuse tap power lead: power plug, ground terminal and two fuse taps</figcaption></figure>
 
@@ -237,7 +237,7 @@
 <section class="page">
   <div class="step" id="s3"><span class="chip"><span>3</span></span><h2>MAKE THE CIGARETTE POWER LEAD</h2></div>
   <p><b>If you're powering the unit via the fuse box</b>, skip this step and go to <a href="#s7">step 7</a>.</p>
-  <div class="call imp"><span class="lab">IMPORTANT</span><p><b>Got a KALTEC kit or Cigarette to Power Harness?</b> Skip this step, connect your power lead and go straight to <a href="#s4">step 4</a>.</p></div>
+  <div class="call imp"><span class="lab">IMPORTANT</span><p><b>Got a KALTEC kit?</b> Skip this step, connect your power lead and go straight to <a href="#s4">step 4</a>.</p></div>
   <p>You're joining the head unit's power plug to a cigarette plug lead. Only three wires get used.</p>
 
   <h3>3.1 FIND THE POWER PLUG</h3>
@@ -364,7 +364,7 @@
 <!-- ============ 13 · STEP 7 (intro, 7.1) ============ -->
 <section class="page">
   <div class="step" id="s7"><span class="chip"><span>7</span></span><h2>FUSE BOX POWER</h2></div>
-  <div class="call"><span class="lab">TIP</span><p><b>Got a KALTEC fuse tap power kit or Fuse Box to Power Harness?</b> Skip 7.1 and start at <a href="#s72">7.2</a>.</p></div>
+  <div class="call"><span class="lab">TIP</span><p><b>Got a KALTEC fuse tap power kit?</b> Skip 7.1 and start at <a href="#s72">7.2</a>.</p></div>
   <p>Your head unit comes with a power plug, and we only need 3 of its wires. The two power wires get extended to reach the fuse box and plug into it with fuse taps. The ground wire goes to a bolt in the slot. Check your manual for the right wires. They're usually:</p>
   <table>
     <colgroup><col style="width:42mm"><col style="width:24mm"><col></colgroup>
@@ -641,7 +641,7 @@
 
   <h3>LICENCE</h3>
   <p class="small">This guide and its photos are free to share and adapt under <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">CC BY-SA 4.0</a>: credit KALTEC with a link to the repo. The bracket design is free to build, change and sell under <a href="https://ohwr.org/cern_ohl_s_v2.txt">CERN-OHL-S-2.0</a>.</p>
-  <p class="tiny" style="margin-top:6mm">KALTEC · CC BY-SA 4.0 · github.com/kalteclabs/fg-falcon-carplay-unit<br>Designed by KALTEC · github.com/kalteclabs · CERN-OHL-S-2.0<br>FG Falcon CarPlay unit · Install guide (PDF) v2.1 · 29 Nov 2026</p>
+  <p class="tiny" style="margin-top:6mm">KALTEC · CC BY-SA 4.0 · github.com/kalteclabs/fg-falcon-carplay-unit<br>Designed by KALTEC · github.com/kalteclabs · CERN-OHL-S-2.0<br>FG Falcon CarPlay unit · Install guide (PDF) v2.2 · 3 Dec 2026</p>
   <img src="brand/kaltec-logo-primary-colour-light.svg" alt="KALTEC" style="position:absolute; right:16mm; bottom:22mm; height:22mm">
   <div class="foot"><img src="brand/kaltec-mark-small-colour-light.svg" alt=""><span>KALTEC · github.com/kalteclabs</span><span class="doc">FG Falcon CarPlay unit · Install guide</span><span class="n"></span></div>
 </section>
